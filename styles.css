@@ -27,9 +27,27 @@
   --border:       rgba(77,255,124,0.1);
   --border-md:    rgba(77,255,124,0.22);
   --border-bright:rgba(77,255,124,0.38);
-  --font:         'JetBrains Mono', monospace;
+  --font-heading: 'Platypi', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+
+}
+/* Apply to all headings — does NOT touch sim canvas or code elements */
+h1, h2, h3, h4, h5, h6,
+.nav-brand, .page-title, .section-title,
+.module-title, .unit-label, .card-heading {
+  font-family: var(--font-heading) !important;
 }
 
+body, p, span, li, label, input, button, td, th {
+  font-family: var(--font-body) !important;
+}
+
+/* Preserve monospace in sim areas — do NOT override these */
+canvas, .code-block, .terminal, .mono,
+[class*="mono"], [class*="terminal"],
+[class*="code"], pre, code {
+  font-family: inherit !important; /* keeps JetBrains Mono / IBM Plex Mono intact */
+}
 *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
 html { scroll-behavior:smooth; }
 
