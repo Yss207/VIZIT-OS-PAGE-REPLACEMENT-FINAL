@@ -54,7 +54,7 @@ html { scroll-behavior:smooth; }
 body {
   background: var(--bg);
   color: var(--green);
-  font-family: var(--font);
+  font-family: var(--font-body) !important;
   font-size: 14px;
   line-height: 1.75;
   overflow-x: hidden;
